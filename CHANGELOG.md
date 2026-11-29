@@ -1,3 +1,10 @@
+# [1.3.0-dev.3](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* **Tubi:** restore the correct Android TV version codes ([8a11f23](https://github.com/semicoloncolonel/tv-morphe-patches/commit/8a11f23801d4268f8fd0a7257ee67e18cbc25da3)), closes [#37](https://github.com/semicoloncolonel/tv-morphe-patches/issues/37)
+
 # [1.3.0-dev.2](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-11-29)
 
 
