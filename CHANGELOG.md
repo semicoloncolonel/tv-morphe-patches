@@ -1,3 +1,10 @@
+# [1.3.0-dev.4](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* testing MLB (Android TV) 26.22.0.23 ([6f7e79d](https://github.com/semicoloncolonel/tv-morphe-patches/commit/6f7e79dc1cdd317cf05a09963ac347d821492a1e))
+
 # [1.3.0-dev.3](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-11-29)
 
 
