@@ -1,3 +1,18 @@
+# [1.3.0-dev.5](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** Pin semantic-release to 25, and restore the bug report form ([ac3f516](https://github.com/semicoloncolonel/tv-morphe-patches/commit/ac3f5166afe1c437364910795c9531078e692988))
+* testing Disney+ (Android TV) 26.22.0+rc3-2026.12.02 ([85a161f](https://github.com/semicoloncolonel/tv-morphe-patches/commit/85a161fc8ecd1efb90738792915c2a0489c9bfb5))
+* testing Fox One (Android TV) 1.22.0, JustWatch (Android TV) 26.48.2 ([9127e25](https://github.com/semicoloncolonel/tv-morphe-patches/commit/9127e255d270774e2cbf94d626ebc66cd5ce230d))
+* testing Starz (Android TV) 6.12.3, Tubi (Android TV) 10.48.5000 ([8906e2a](https://github.com/semicoloncolonel/tv-morphe-patches/commit/8906e2ae8208a01b842583341a119e8d85477930))
+
+
+### Features
+
+* **ci:** Check the community requests feed for supported apps ([251d0de](https://github.com/semicoloncolonel/tv-morphe-patches/commit/251d0debac4e9911db224a427499f14043de97bb))
+
 # [1.3.0-dev.4](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-01)
 
 
