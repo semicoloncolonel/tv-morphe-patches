@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* Restore the bug report form ([eb23224](https://github.com/semicoloncolonel/tv-morphe-patches/commit/eb23224309bbba591c56e4ccd96c7bc32bfe46dc))
+
 ## [1.2.0](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.1.2...v1.2.0) (2026-11-28)
 
 ### New apps
