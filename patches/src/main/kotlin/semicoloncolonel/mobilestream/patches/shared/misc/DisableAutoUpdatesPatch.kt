@@ -10,6 +10,7 @@ import app.morphe.patcher.patch.resourcePatch
 import semicoloncolonel.mobilestream.patches.moviesanywhere.shared.Constants as MoviesAnywhere
 import semicoloncolonel.mobilestream.patches.fandango.shared.Constants as Fandango
 import semicoloncolonel.mobilestream.patches.abcnews.shared.Constants as AbcNews
+import semicoloncolonel.mobilestream.patches.amcplus.shared.Constants as AmcPlus
 import semicoloncolonel.mobilestream.patches.cbsnews.shared.Constants as CbsNews
 import semicoloncolonel.mobilestream.patches.cnn.shared.Constants as Cnn
 import semicoloncolonel.mobilestream.patches.foxlocal.shared.Constants as FoxLocal
@@ -76,6 +77,7 @@ val disableAutoUpdatesPatch = resourcePatch(
         Cnn.COMPATIBILITY,
         FoxLocal.COMPATIBILITY,
         FoxNews.COMPATIBILITY,
+        AmcPlus.COMPATIBILITY,
     )
 
     execute {

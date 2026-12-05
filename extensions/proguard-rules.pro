@@ -162,6 +162,13 @@
 # CNBC, NBC News, and MS NOW — "Skip ads". Called only from the injected shouldInterceptRequest.
 -keep class semicoloncolonel.mobilestream.extension.nbcuott.ClipAdFilter { public static *; }
 
+# AMC+ — "Skip ads". register / onAdEvent are called only from injected
+# smali in the Doris player via invoke-static.
+-keep class semicoloncolonel.mobilestream.extension.amcplus.ads.AmcPlusSkipAds {
+    public static void register(java.lang.Object);
+    public static void onAdEvent(java.lang.Object, java.lang.Object);
+}
+
 # Rakuten TV — "Skip ads". attach() is called only from injected smali.
 -keep class semicoloncolonel.mobilestream.extension.rakuten.RakutenAds {
     public static void attach(android.webkit.WebView);
