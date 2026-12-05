@@ -48,6 +48,8 @@ To download the Android TV build directly, use [Aurora Store](https://auroraoss.
 
 ## Installing Hulu on Android TV
 
+> **Hulu is moving into Disney+.** Disney is bringing Hulu into the Disney+ app, starting in December 2026, and has not announced when the standalone Hulu app will stop working. When it does, these patches will no longer apply. Disney+ has its own patches on this list.
+
 Hulu on Android TV takes a few extra steps, because its app is a split bundle and the patched result installs as a single file. Follow these in order.
 
 1. **Download the full app bundle, not a single APK.** You need the Android TV build: `com.hulu.livingroomplus`, version `C59F39CFP3.10.33`, including the `armeabi_v7a` split. Hulu's native libraries live in that split, so a base-only APK, or Morphe Manager's "Use installed app" on a Play Store copy, leaves them out and the patched app closes at launch. The simplest source is APKMirror. In the APK Download Helper, select Hulu, set the source to APKMirror, and download the bundle.
