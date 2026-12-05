@@ -73,6 +73,7 @@ body:
         - "The Roku Channel"
         - "Tubi"
         - "YouTube TV"
+        - "Zattoo"
         - "Other (name it in the description)"
     validations:
       required: true
