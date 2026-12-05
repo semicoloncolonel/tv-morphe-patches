@@ -139,6 +139,10 @@
 
 # Tubi — "Highest quality". Called only from injected smali.
 -keep class semicoloncolonel.mobilestream.extension.tubi.TubiQuality { public static *; }
+# Tubi — "Hide video quality survey". Called only from injected smali.
+-keep class semicoloncolonel.mobilestream.extension.tubi.TubiQualitySurvey {
+    public static void attach(android.webkit.WebView);
+}
 -keep class semicoloncolonel.mobilestream.extension.hbomax.HboQuality { public static *; }
 
 # Shared "Hide rating prompt". launchReviewFlow() replaces Google Play's

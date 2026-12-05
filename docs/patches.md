@@ -36,6 +36,7 @@ Each row is a patch, the Android TV apps it is for, and what it does. Morphe Man
 | Hide unavailable titles | JustWatch (off by default) | Hides Watchlist titles that are not on the services you picked. With All picked, hides titles that no service offers, except unreleased titles. |
 | Hide update prompt | ABC News | Stops the app from asking for, or requiring, an update from Google Play. A required update would otherwise lock out the patched version. |
 | Hide update prompts | Tubi | Stops the app from asking you to update. A patched app cannot be updated through Google Play. |
+| Hide video quality survey | Tubi (experimental, off by default) | Stops the "How is your video quality?" question during live channels. |
 | Hide watched titles | JustWatch (off by default) | Hides movies you marked as seen and shows you are caught up on from the Watchlist. |
 | Highest quality | Tubi | Plays the highest-resolution version of each title and live channel, at its highest bitrate. Turn it off if videos buffer. |
 | Mask ads | Fandango at Home | Covers the ads in free titles with a "We'll be right back!" screen and mutes them. Fandango streams a free title only after its ads play, so the ads cannot be removed. Its Show it in your language option, experimental and off by default, shows the cover in your device's language when it is Arabic, Chinese, French, German, Greek, Italian, Korean, Portuguese, Russian, Spanish, Tagalog, or Vietnamese; other languages show English. |
