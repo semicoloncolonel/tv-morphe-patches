@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.3.0-dev.9",
+  "version": "1.3.0-dev.10",
   "patches": [
     {
       "name": "Allow screenshots",
@@ -215,6 +215,38 @@
                 "X86": 53550569
               },
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Block analytics & tracking",
+      "description": "Stops the app's analytics, ad measurement, and marketing services.",
+      "default": false,
+      "category": "Privacy",
+      "compatiblePackages": [
+        {
+          "packageName": "com.amcplus.amcandroidtv",
+          "name": "AMC+",
+          "description": "The AMC+ Android TV app.",
+          "apkFileType": "APKM",
+          "appIconColor": "#171717",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.1.0",
+              "versionCodes": {
+                "ARM64_V8A": 200001206,
+                "ARMEABI_V7A": 200001206,
+                "X86_64": 200001206,
+                "X86": 200001206
+              },
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }
@@ -2349,6 +2381,61 @@
                 "X86": 2026101618
               },
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.amcplus.amcandroidtv",
+          "name": "AMC+",
+          "description": "The AMC+ Android TV app.",
+          "apkFileType": "APKM",
+          "appIconColor": "#171717",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.1.0",
+              "versionCodes": {
+                "ARM64_V8A": 200001206,
+                "ARMEABI_V7A": 200001206,
+                "X86_64": 200001206,
+                "X86": 200001206
+              },
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable over-the-air updates",
+      "description": "Keeps the app on the code that shipped in the APK, so the AMC+ server cannot replace it with a downloaded update that could undo the other patches.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.amcplus.amcandroidtv",
+          "name": "AMC+",
+          "description": "The AMC+ Android TV app.",
+          "apkFileType": "APKM",
+          "appIconColor": "#171717",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.1.0",
+              "versionCodes": {
+                "ARM64_V8A": 200001206,
+                "ARMEABI_V7A": 200001206,
+                "X86_64": 200001206,
+                "X86": 200001206
+              },
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }
@@ -6405,6 +6492,38 @@
                 "ARMEABI_V7A": 179560413,
                 "X86_64": 179560413,
                 "X86": 179560413
+              },
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Skip ads (experimental)",
+      "description": "Skips the ads in videos for plans that have them. Not yet tested on a plan with ads.",
+      "default": true,
+      "category": "Ads",
+      "compatiblePackages": [
+        {
+          "packageName": "com.amcplus.amcandroidtv",
+          "name": "AMC+",
+          "description": "The AMC+ Android TV app.",
+          "apkFileType": "APKM",
+          "appIconColor": "#171717",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.1.0",
+              "versionCodes": {
+                "ARM64_V8A": 200001206,
+                "ARMEABI_V7A": 200001206,
+                "X86_64": 200001206,
+                "X86": 200001206
               },
               "isExperimental": true,
               "minSdk": null,
