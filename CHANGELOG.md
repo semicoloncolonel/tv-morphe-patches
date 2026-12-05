@@ -1,3 +1,11 @@
+# [1.3.0-dev.6](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-05)
+
+
+### Features
+
+* **Zattoo:** Add Block analytics & tracking and Hide device identifiers ([2ac6c30](https://github.com/semicoloncolonel/tv-morphe-patches/commit/2ac6c3033d923049e0ead82d9c8a673d30157bec)), closes [#53](https://github.com/semicoloncolonel/tv-morphe-patches/issues/53)
+* **Zattoo:** Add the Android TV app with Skip ads ([83c1d63](https://github.com/semicoloncolonel/tv-morphe-patches/commit/83c1d632d75bb0ba0954464ce04b81ab9c5cfe07)), closes [#53](https://github.com/semicoloncolonel/tv-morphe-patches/issues/53)
+
 # [1.3.0-dev.5](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-04)
 
 
