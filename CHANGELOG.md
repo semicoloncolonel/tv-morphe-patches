@@ -1,3 +1,10 @@
+# [1.3.0-dev.7](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.6...v1.3.0-dev.7) (2026-12-05)
+
+
+### Bug Fixes
+
+* testing The Roku Channel (Android TV) 2.0.94 ([6075330](https://github.com/semicoloncolonel/tv-morphe-patches/commit/6075330357cf9782cd73ee0c5fc11709b4103150))
+
 # [1.3.0-dev.6](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-05)
 
 
