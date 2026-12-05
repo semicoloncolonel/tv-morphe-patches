@@ -22,18 +22,26 @@ import semicoloncolonel.mobilestream.extension.shared.misc.AdBreakText;
 /**
  * Tubi Android TV: masks live ad breaks with a black screen and muted audio.
  *
- * Tubi plays its live channels through Fox's player SDK (TubiFoxPlayerTVFragment),
- * whose ads are stitched into the stream server-side, so they cannot be cut out.
- * Every ad event the SDK raises, from Yospace or IMA alike, goes through
- * FoxPlayer.dispatchAdEvent(FoxAdEvent), and the patch hands each one here.
+ * Live ads are stitched into the stream server-side, so they cannot be cut
+ * out. Tubi plays live channels two ways, and each reports its ad events here:
+ *
+ * - Third-party channels (Dateline 24/7 and most others) play in the web app,
+ *   in its own hls.js player. TubiLiveWeb relays that player's ad events.
+ * - Channels the web app marks as Fox content play through Fox's native player
+ *   SDK (TubiFoxPlayerTVFragment). Every ad event that SDK raises, from Yospace
+ *   or IMA alike, goes through FoxPlayer.dispatchAdEvent(FoxAdEvent), and the
+ *   patch hands each one to onFoxAdEvent.
+ *
+ * Fox path:
  * AD_BREAK_STARTED, AD_STARTED, and the roughly once-a-second AD_PROGRESS are
  * ticks: the first raises the mask, later ones keep it up. AD_BREAK_ENDED
  * lifts it, and so does a gap in the ticks, in case the end event is lost.
  * On-demand streams are ignored: Skip ads handles those.
  *
  * Tubi has a single activity (MainActivity) that hosts the web UI and the
- * player fragments, so the cover goes over it. Muting uses Fox's own
- * setMute(boolean); the media stream is muted only if that fails.
+ * player fragments, so the cover goes over it. On the Fox path, muting uses
+ * Fox's own setMute(boolean), and the media stream is muted only if that
+ * fails. On the web path, the web app's video element is muted.
  *
  * Pluto TV's PlutoLiveMask (ported from ajstrick81's design) is the model.
  */
@@ -53,6 +61,8 @@ public final class TubiLiveMask {
 
     private static FrameLayout cover;
     private static boolean shown;
+    private static boolean webSource;     // the break came from the web player
+    private static boolean webMuted;      // true only if WE muted the web video
     private static boolean playerMuted;   // true only if WE muted the Fox player
     private static boolean streamMuted;
     private static int savedStreamVolume = -1;
@@ -74,14 +84,16 @@ public final class TubiLiveMask {
 
     private static final class Show implements Runnable {
         private final long hideAfterMs;
+        private final boolean web;
 
-        Show(long hideAfterMs) {
+        Show(long hideAfterMs, boolean web) {
             this.hideAfterMs = hideAfterMs;
+            this.web = web;
         }
 
         @Override
         public void run() {
-            showOrKeep(hideAfterMs);
+            showOrKeep(hideAfterMs, web);
         }
     }
 
@@ -176,7 +188,7 @@ public final class TubiLiveMask {
                 case "AD_PROGRESS":
                 case "AD_BUFFERING":
                     foxPlayer = player;
-                    MAIN.post(new Show(HIDE_DELAY_MS));
+                    MAIN.post(new Show(HIDE_DELAY_MS, false));
                     break;
                 case "AD_COMPLETED":
                     MAIN.post(SHORTEN);
@@ -192,6 +204,23 @@ public final class TubiLiveMask {
         } catch (Throwable t) {
             Log.w(TAG, "could not read ad event: " + t);
         }
+    }
+
+    // Web path: TubiLiveWeb relays the web player's events through these.
+
+    /** tb_adStart or tb_adTime: an ad is playing. */
+    static void onWebAdTick() {
+        MAIN.post(new Show(HIDE_DELAY_MS, true));
+    }
+
+    /** tb_adComplete: one ad ended; the next one re-arms the mask. */
+    static void onWebAdComplete() {
+        MAIN.post(SHORTEN);
+    }
+
+    /** tb_adPodComplete: the break is over. */
+    static void onWebAdPodComplete() {
+        MAIN.post(new Lift("tb_adPodComplete"));
     }
 
     private static boolean isVod(Object player) {
@@ -212,16 +241,17 @@ public final class TubiLiveMask {
         }
     }
 
-    private static void showOrKeep(long hideAfterMs) {
+    private static void showOrKeep(long hideAfterMs, boolean web) {
         MAIN.removeCallbacks(HIDE);
         MAIN.postDelayed(HIDE, hideAfterMs);
         if (shown) return;
+        webSource = web;
         MAIN.removeCallbacks(FAILSAFE);
         MAIN.postDelayed(FAILSAFE, FAILSAFE_MS);
         mute();
         showCover();
         shown = true;
-        Log.i(TAG, "live ad break: mask on");
+        Log.i(TAG, "live ad break: mask on (" + (web ? "web player" : "Fox player") + ")");
     }
 
     private static void lift(String reason) {
@@ -277,6 +307,10 @@ public final class TubiLiveMask {
     }
 
     private static void mute() {
+        if (webSource) {
+            if (!webMuted) webMuted = TubiLiveWeb.setVideoMuted(true);
+            return;
+        }
         if (playerMuted || streamMuted) return;
         // Leave the audio alone if the user had already muted the player.
         if (isPlayerMuted()) return;
@@ -296,6 +330,10 @@ public final class TubiLiveMask {
     }
 
     private static void unmute() {
+        if (webMuted) {
+            TubiLiveWeb.setVideoMuted(false);
+            webMuted = false;
+        }
         if (playerMuted) {
             setPlayerMute(false);
             playerMuted = false;

@@ -61,6 +61,13 @@
     public static void unregisterActivity(android.app.Activity);
     public static void onPlayerPause(android.app.Activity);
 }
+-keep class semicoloncolonel.mobilestream.extension.tubi.ads.TubiLiveWeb {
+    public static void attach(android.webkit.WebView);
+}
+# The web app calls the bridge by its method name.
+-keep class semicoloncolonel.mobilestream.extension.tubi.ads.TubiLiveWeb$Bridge {
+    @android.webkit.JavascriptInterface <methods>;
+}
 
 # HBO Max — "Skip ads". guard() is called only from injected smali.
 -keep class semicoloncolonel.mobilestream.extension.hbomax.ads.HboAdOriginFilter {
