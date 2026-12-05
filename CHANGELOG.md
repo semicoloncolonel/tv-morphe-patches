@@ -1,3 +1,10 @@
+# [1.3.0-dev.8](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.7...v1.3.0-dev.8) (2026-12-05)
+
+
+### Bug Fixes
+
+* Mark the versions tested for 1.2.2 as stable on dev ([6dc6314](https://github.com/semicoloncolonel/tv-morphe-patches/commit/6dc6314c3cac057d2451680d505fb109f90169a3))
+
 # [1.3.0-dev.7](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.6...v1.3.0-dev.7) (2026-12-05)
 
 
