@@ -1,3 +1,13 @@
+# [1.3.0-dev.9](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.8...v1.3.0-dev.9) (2026-12-05)
+
+
+### Features
+
+* Add an experimental Hide video quality survey patch for Tubi ([1a15c31](https://github.com/semicoloncolonel/tv-morphe-patches/commit/1a15c31b57d5dd5f6f5203dba82854ee02f27047))
+* Add an experimental Mask live ad breaks patch for Tubi ([a09bd71](https://github.com/semicoloncolonel/tv-morphe-patches/commit/a09bd7193ec9fcefa8bbae2947d753b3b05df913))
+* Add an experimental Skip launch video patch for Tubi ([8c61bdc](https://github.com/semicoloncolonel/tv-morphe-patches/commit/8c61bdc4f9a188455efee52e01cf2fbea95aa9e6))
+* **Tubi:** Mask ad breaks on live channels in the web player ([1684fc4](https://github.com/semicoloncolonel/tv-morphe-patches/commit/1684fc41bc730c86866d10932c91957e65e8d1b4))
+
 # [1.3.0-dev.8](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.7...v1.3.0-dev.8) (2026-12-05)
 
 
