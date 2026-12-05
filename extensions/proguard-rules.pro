@@ -53,6 +53,15 @@
     public static void setAviaPlayer(java.lang.Object);
 }
 
+# Tubi — "Mask live ad breaks". All four entry points are called only from
+# injected smali via invoke-static.
+-keep class semicoloncolonel.mobilestream.extension.tubi.ads.TubiLiveMask {
+    public static void onFoxAdEvent(java.lang.Object, java.lang.Object);
+    public static void registerActivity(android.app.Activity);
+    public static void unregisterActivity(android.app.Activity);
+    public static void onPlayerPause(android.app.Activity);
+}
+
 # HBO Max — "Skip ads". guard() is called only from injected smali.
 -keep class semicoloncolonel.mobilestream.extension.hbomax.ads.HboAdOriginFilter {
     public static void guard(java.lang.Object);
