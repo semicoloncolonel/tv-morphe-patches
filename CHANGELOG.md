@@ -1,3 +1,15 @@
+# [1.3.0-dev.10](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.9...v1.3.0-dev.10) (2026-12-05)
+
+
+### Bug Fixes
+
+* **AMC+:** Refuse a base.apk alone for Disable auto-updates too ([05793b5](https://github.com/semicoloncolonel/tv-morphe-patches/commit/05793b57305329c39e3c5e8da1f6a38c08fde0d0))
+
+
+### Features
+
+* **AMC+:** Add the Android TV app with Skip ads and Block analytics ([bec0b90](https://github.com/semicoloncolonel/tv-morphe-patches/commit/bec0b90c43ffd24fab42e174ee9b03a2add3d533))
+
 # [1.3.0-dev.9](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.8...v1.3.0-dev.9) (2026-12-05)
 
 
