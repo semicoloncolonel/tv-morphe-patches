@@ -36,11 +36,12 @@ Each row is a patch, the Android TV apps it is for, and what it does. Morphe Man
 | Hide unavailable titles | JustWatch (off by default) | Hides Watchlist titles that are not on the services you picked. With All picked, hides titles that no service offers, except unreleased titles. |
 | Hide update prompt | ABC News | Stops the app from asking for, or requiring, an update from Google Play. A required update would otherwise lock out the patched version. |
 | Hide update prompts | Tubi | Stops the app from asking you to update. A patched app cannot be updated through Google Play. |
+| Hide video quality survey | Tubi (experimental, off by default) | Stops the "How is your video quality?" question during live channels. |
 | Hide watched titles | JustWatch (off by default) | Hides movies you marked as seen and shows you are caught up on from the Watchlist. |
 | Highest quality | Tubi | Plays the highest-resolution version of each title and live channel, at its highest bitrate. Turn it off if videos buffer. |
 | Mask ads | Fandango at Home | Covers the ads in free titles with a "We'll be right back!" screen and mutes them. Fandango streams a free title only after its ads play, so the ads cannot be removed. Its Show it in your language option, experimental and off by default, shows the cover in your device's language when it is Arabic, Chinese, French, German, Greek, Italian, Korean, Portuguese, Russian, Spanish, Tagalog, or Vietnamese; other languages show English. |
 | Mask live ad breaks | MLB (off by default) | Covers live gambling-ad breaks with a notice. Its Show it in your language option, experimental and off by default, shows the cover in your device's language when it is Arabic, Chinese, French, German, Greek, Italian, Korean, Portuguese, Russian, Spanish, Tagalog, or Vietnamese; other languages show English. |
-| Mask live ad breaks | Pluto TV | Covers live ad breaks with a "We'll be right back!" screen and mutes them. Its Show it in your language option, experimental and off by default, shows the cover in your device's language when it is Arabic, Chinese, French, German, Greek, Italian, Korean, Portuguese, Russian, Spanish, Tagalog, or Vietnamese; other languages show English. |
+| Mask live ad breaks | Pluto TV, Tubi (experimental, off by default) | Covers live ad breaks with a "We'll be right back!" screen and mutes them. Its Show it in your language option, experimental and off by default, shows the cover in your device's language when it is Arabic, Chinese, French, German, Greek, Italian, Korean, Portuguese, Russian, Spanish, Tagalog, or Vietnamese; other languages show English. |
 | Opt out of data sale & sharing | CBS News, Fox Local, Fox News | Starts the app opted out of the sale and sharing of your data. |
 | Reject tracking consent | NBA, NFL | Answers the app's tracking consent prompt with Reject All, so the prompt does not appear and the optional trackers stay off. |
 | Remove social sign-in | Tubi | Removes the Continue with Google sign-in option. |
@@ -69,6 +70,7 @@ Each row is a patch, the Android TV apps it is for, and what it does. Morphe Man
 | Skip ads (experimental) | Hulu | Removes the ads Hulu stitches into its on-demand videos, through an in-process native hook, with no root. It removed the ad breaks from an on-demand episode in testing, but it has not been tested widely and may not remove every ad. It only removes explicit ad periods, so it does not affect ad-free content. Live broadcast commercials are part of the broadcast and still play. Sign in with the activation code at hulu.com/activate. |
 | Skip launch video | Disney+ | Opens the app without the branded intro animation. |
 | Skip launch video | Pluto TV | Opens the app with the static logo instead of the branded intro video. |
+| Skip launch video | Tubi (experimental, off by default) | Opens the app without the animated Tubi logo and its sound. |
 | Skip lion intro | MGM+ | Opens the app after the MGM+ logo, without the lion intro video. |
 | Skip pre-roll promo | Starz | Starts titles without the promo for other Starz shows that plays first. |
 | Skip splash sound | Fox One | Opens the app with the silent splash animation. Without it, a re-signed Fox One 1.21.0 plays a few seconds of static at launch. |
