@@ -11,6 +11,7 @@ import semicoloncolonel.mobilestream.patches.moviesanywhere.shared.Constants as 
 import semicoloncolonel.mobilestream.patches.fandango.shared.Constants as Fandango
 import semicoloncolonel.mobilestream.patches.abcnews.shared.Constants as AbcNews
 import semicoloncolonel.mobilestream.patches.amcplus.shared.Constants as AmcPlus
+import semicoloncolonel.mobilestream.patches.amcplus.shared.requireNativeLibrariesPatch
 import semicoloncolonel.mobilestream.patches.cbsnews.shared.Constants as CbsNews
 import semicoloncolonel.mobilestream.patches.cnn.shared.Constants as Cnn
 import semicoloncolonel.mobilestream.patches.foxlocal.shared.Constants as FoxLocal
@@ -79,6 +80,10 @@ val disableAutoUpdatesPatch = resourcePatch(
         FoxNews.COMPATIBILITY,
         AmcPlus.COMPATIBILITY,
     )
+
+    // Refuses an AMC+ base.apk without its native libraries, as every AMC+
+    // patch does. It checks the package first, so other apps are not affected.
+    dependsOn(requireNativeLibrariesPatch)
 
     execute {
         document("AndroidManifest.xml").use { document ->
