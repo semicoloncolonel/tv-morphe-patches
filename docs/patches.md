@@ -69,6 +69,7 @@ Each row is a patch, the Android TV apps it is for, and what it does. Morphe Man
 | Skip ads (experimental) | Hulu | Removes the ads Hulu stitches into its on-demand videos, through an in-process native hook, with no root. It removed the ad breaks from an on-demand episode in testing, but it has not been tested widely and may not remove every ad. It only removes explicit ad periods, so it does not affect ad-free content. Live broadcast commercials are part of the broadcast and still play. Sign in with the activation code at hulu.com/activate. |
 | Skip launch video | Disney+ | Opens the app without the branded intro animation. |
 | Skip launch video | Pluto TV | Opens the app with the static logo instead of the branded intro video. |
+| Skip launch video | Tubi (experimental, off by default) | Opens the app without the animated Tubi logo and its sound. |
 | Skip lion intro | MGM+ | Opens the app after the MGM+ logo, without the lion intro video. |
 | Skip pre-roll promo | Starz | Starts titles without the promo for other Starz shows that plays first. |
 | Skip splash sound | Fox One | Opens the app with the silent splash animation. Without it, a re-signed Fox One 1.21.0 plays a few seconds of static at launch. |
