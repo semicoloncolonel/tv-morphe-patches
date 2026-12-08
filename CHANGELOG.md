@@ -1,3 +1,15 @@
+# [1.3.0-dev.12](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.11...v1.3.0-dev.12) (2026-12-08)
+
+
+### Bug Fixes
+
+* **Pairip:** Skip the license check on devices without the Play Store ([e983f87](https://github.com/semicoloncolonel/tv-morphe-patches/commit/e983f87ccad7d0954d7467524bb3308a9fd86f31)), closes [#60](https://github.com/semicoloncolonel/tv-morphe-patches/issues/60)
+
+
+### Features
+
+* **Peacock:** Add Disable Play Integrity check ([ec0283a](https://github.com/semicoloncolonel/tv-morphe-patches/commit/ec0283a69030ca7c4e574a607aa9234dd9c39e16))
+
 # [1.3.0-dev.11](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.10...v1.3.0-dev.11) (2026-12-08)
 
 
