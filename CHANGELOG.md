@@ -1,3 +1,10 @@
+# [1.3.0-dev.11](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.10...v1.3.0-dev.11) (2026-12-08)
+
+
+### Bug Fixes
+
+* testing Apple TV (Android TV) 17.0.5, HBO Max (Android TV) 22.2.0.77 ([3cf4660](https://github.com/semicoloncolonel/tv-morphe-patches/commit/3cf46609840a6ae6b22eafd8358e34abe02c2e72))
+
 # [1.3.0-dev.10](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.9...v1.3.0-dev.10) (2026-12-05)
 
 
