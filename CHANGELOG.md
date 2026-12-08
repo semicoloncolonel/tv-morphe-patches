@@ -1,3 +1,10 @@
+# [1.3.0-dev.13](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.12...v1.3.0-dev.13) (2026-12-08)
+
+
+### Bug Fixes
+
+* testing HBO Max (Android TV) 22.2.0.77 ([6717795](https://github.com/semicoloncolonel/tv-morphe-patches/commit/6717795808f82ddf32e4384a58a394d8350ffa23))
+
 # [1.3.0-dev.12](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.11...v1.3.0-dev.12) (2026-12-08)
 
 
