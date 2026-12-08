@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.3.0-dev.11",
+  "version": "1.3.0-dev.12",
   "patches": [
     {
       "name": "Allow screenshots",
@@ -1513,7 +1513,7 @@
     },
     {
       "name": "Disable Pairip license check",
-      "description": "Lets the patched app start by skipping Google's Pairip license check.",
+      "description": "Lets the patched app start by skipping Google's Pairip license check, including on devices without the Play Store.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -1588,6 +1588,45 @@
                 "X86_64": 2000094,
                 "X86": 2000094
               },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Play Integrity check",
+      "description": "Stops the app from checking the patched install with Google Play Integrity, so it cannot show an error screen for it.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.peacocktv.peacockandroid",
+          "name": "Peacock",
+          "description": "The Peacock app.",
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "7.11.200",
+              "versionCodes": {
+                "ARM64_V8A": 230711200,
+                "ARMEABI_V7A": 230711200,
+                "X86_64": 230711200,
+                "X86": 230711200
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "7.10.200",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
