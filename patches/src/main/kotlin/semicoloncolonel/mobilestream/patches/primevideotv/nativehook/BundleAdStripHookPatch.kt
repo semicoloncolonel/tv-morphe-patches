@@ -2,7 +2,7 @@
  * The native ad strip is a port of ajstrick81's Prime Video Android TV patch
  * (GPL-3.0): https://github.com/ajstrick81/morphe-androidtv-patches
  * ALL CREDIT FOR THE ORIGINAL DESIGN GOES TO ajstrick81. Changes: built for
- * arm64-v8a (which the original never shipped), and the v7a-only inline mid-roll
+ * arm64-v8a as well as armeabi-v7a, and the v7a-only inline mid-roll
  * patch reports "not applicable" on arm64 instead of logging every 500ms.
  */
 
