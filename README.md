@@ -9,7 +9,7 @@
   <br>
   <sub>Open this link on the device with Morphe Manager installed.</sub>
   <br><br>
-  <a href="https://morphe.software/add-source?github=semicoloncolonel/mobile-privacy-patches"><img alt="Add the phone patches to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_the-phone_patches-4f46e5?style=flat-square"></a>
+  <a href="https://morphe.software/add-source?github=semicoloncolonel/mobile-morphe-patches"><img alt="Add the phone patches to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_the-phone_patches-4f46e5?style=flat-square"></a>
 </p>
 
 <!-- signer:start -->
@@ -22,7 +22,7 @@
 
 This repository holds the source of the Android TV patches, their releases, the `patches-bundle.json` that Morphe Manager reads, and the issues for the Android TV apps.
 
-> **New source.** Starting version 1.2.0, the Android TV patches are built and released from this repository. The phone source, mobile-privacy-patches, includes the Android TV apps up to its 1.1.0 release. Hulu is in testing and is marked experimental.
+> **New source.** Starting version 1.2.0, the Android TV patches are built and released from this repository. The phone source, mobile-morphe-patches, includes the Android TV apps up to its 1.1.0 release. Hulu is in testing and is marked experimental.
 
 ## Install
 
@@ -30,7 +30,7 @@ This repository holds the source of the Android TV patches, their releases, the 
 2. Add this source in Morphe Manager with the link above, or go to Sources, tap +, choose Remote, and paste `https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/main/patches-bundle.json`.
 3. Select the file and apply the patches.
 
-The phone patches are a separate source, [mobile-privacy-patches](https://github.com/semicoloncolonel/mobile-privacy-patches). To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
+The phone patches are a separate source, [mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches). To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
 
 ## Apps
 
@@ -66,4 +66,4 @@ This project stands on other people's work. Many patches are ports of [ajstrick8
 
 ## License
 
-[GPLv3](LICENSE), the same license as mobile-privacy-patches.
+[GPLv3](LICENSE), the same license as mobile-morphe-patches.

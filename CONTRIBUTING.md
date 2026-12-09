@@ -6,7 +6,7 @@ Pull requests are welcome, whether it's a fingerprint fix after an app update or
 
 If you've patched an Android TV app this project covers, please send the work here instead of putting it in a new source. When two sources patch the same app, they drift apart, and users end up guessing which one still works. One patch that people help maintain is better than three that nobody does.
 
-Phone apps go to [mobile-privacy-patches](https://github.com/semicoloncolonel/mobile-privacy-patches). If another source already handles an app well, contribute there. The [Morphe patches site](https://morphe-patches.software/) lists every source.
+Phone apps go to [mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches). If another source already handles an app well, contribute there. The [Morphe patches site](https://morphe-patches.software/) lists every source.
 
 ## Overlap
 
