@@ -1,3 +1,15 @@
+# [1.3.0-dev.14](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.13...v1.3.0-dev.14) (2026-12-09)
+
+
+### Bug Fixes
+
+* Keep links to the phone source on its current name ([0439b80](https://github.com/semicoloncolonel/tv-stream-patches/commit/0439b80798eb24edc10c65f4ebc1cdfda877457b))
+
+
+### Features
+
+* Rename the project to TV Stream Patches ([3f108de](https://github.com/semicoloncolonel/tv-stream-patches/commit/3f108dedd18ad090e16c84cdb15b2ff53f173e22))
+
 # [1.3.0-dev.13](https://github.com/semicoloncolonel/tv-morphe-patches/compare/v1.3.0-dev.12...v1.3.0-dev.13) (2026-12-08)
 
 
