@@ -1,13 +1,15 @@
-<h1 align="center">TV Morphe Patches</h1>
+<h1 align="center">TV Stream Patches</h1>
 
 <p align="center">Ad-blocking and anti-tracking patches for Android TV streaming apps.</p>
 
+<p align="center">This project was called TV Morphe Patches until December 2026. Links to the old name lead here.</p>
+
 <p align="center">
-  <a href="https://morphe.software/add-source?github=semicoloncolonel/tv-morphe-patches"><img alt="Add to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_to-Morphe_Manager-4f46e5?style=for-the-badge"></a>
+  <a href="https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches"><img alt="Add to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_to-Morphe_Manager-4f46e5?style=for-the-badge"></a>
   <br>
   <sub>Open this link on the device with Morphe Manager installed.</sub>
   <br><br>
-  <a href="https://morphe.software/add-source?github=semicoloncolonel/mobile-morphe-patches"><img alt="Add the phone patches to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_the-phone_patches-4f46e5?style=flat-square"></a>
+  <a href="https://morphe.software/add-source?github=semicoloncolonel/mobile-privacy-patches"><img alt="Add the phone patches to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_the-phone_patches-4f46e5?style=flat-square"></a>
 </p>
 
 <!-- signer:start -->
@@ -20,21 +22,21 @@
 
 This repository holds the source of the Android TV patches, their releases, the `patches-bundle.json` that Morphe Manager reads, and the issues for the Android TV apps.
 
-> **New source.** Starting version 1.2.0, the Android TV patches are built and released from this repository. The phone source, mobile-morphe-patches, includes the Android TV apps up to its 1.1.0 release. Hulu is in testing and is marked experimental.
+> **New source.** Starting version 1.2.0, the Android TV patches are built and released from this repository. The phone source, mobile-privacy-patches, includes the Android TV apps up to its 1.1.0 release. Hulu is in testing and is marked experimental.
 
 ## Install
 
-1. Download the Android TV build of the app, in a version listed in [Supported apps](https://github.com/semicoloncolonel/tv-morphe-patches/blob/main/docs/apps.md), which also explains how to get the Android TV build.
-2. Add this source in Morphe Manager with the link above, or go to Sources, tap +, choose Remote, and paste `https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/main/patches-bundle.json`.
+1. Download the Android TV build of the app, in a version listed in [Supported apps](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/apps.md), which also explains how to get the Android TV build.
+2. Add this source in Morphe Manager with the link above, or go to Sources, tap +, choose Remote, and paste `https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/main/patches-bundle.json`.
 3. Select the file and apply the patches.
 
-The phone patches are a separate source, [mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches). To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
+The phone patches are a separate source, [mobile-privacy-patches](https://github.com/semicoloncolonel/mobile-privacy-patches). To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
 
 ## Apps
 
 <!-- apps:start -->
 
-TV Morphe Patches supports 34 Android TV apps: ABC News, AMC+, Apple TV, CBS News, CNBC, CNN, Disney+, ESPN, Fandango at Home, Fox Local, Fox News, Fox One, HBO Max, Hulu, JustWatch, MGM+, MLB, Movies Anywhere, MS NOW, NBA, NBC News, NewsNation, NFL, PBS, Peacock, Plex, Pluto TV, Prime Video, Rakuten TV, Starz, The Roku Channel, Tubi, YouTube TV, and Zattoo. [Supported apps](https://github.com/semicoloncolonel/tv-morphe-patches/blob/main/docs/apps.md) lists the patches and the tested versions for each.
+TV Stream Patches supports 34 Android TV apps: ABC News, AMC+, Apple TV, CBS News, CNBC, CNN, Disney+, ESPN, Fandango at Home, Fox Local, Fox News, Fox One, HBO Max, Hulu, JustWatch, MGM+, MLB, Movies Anywhere, MS NOW, NBA, NBC News, NewsNation, NFL, PBS, Peacock, Plex, Pluto TV, Prime Video, Rakuten TV, Starz, The Roku Channel, Tubi, YouTube TV, and Zattoo. [Supported apps](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/apps.md) lists the patches and the tested versions for each.
 
 <!-- apps:end -->
 
@@ -46,7 +48,7 @@ No. This project does not take requests to bypass subscription paywalls. Virtual
 
 ## Report a problem
 
-Open an issue with one of the [forms in this repository](https://github.com/semicoloncolonel/tv-morphe-patches/issues/new/choose). For a security problem, follow the [security policy](SECURITY.md) instead.
+Open an issue with one of the [forms in this repository](https://github.com/semicoloncolonel/tv-stream-patches/issues/new/choose). For a security problem, follow the [security policy](SECURITY.md) instead.
 
 ## Contributing
 
@@ -64,4 +66,4 @@ This project stands on other people's work. Many patches are ports of [ajstrick8
 
 ## License
 
-[GPLv3](LICENSE), the same license as mobile-morphe-patches.
+[GPLv3](LICENSE), the same license as mobile-privacy-patches.

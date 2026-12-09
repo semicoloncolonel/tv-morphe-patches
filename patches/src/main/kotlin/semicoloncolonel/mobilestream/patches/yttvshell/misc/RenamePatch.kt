@@ -5,7 +5,7 @@ import app.morphe.patcher.patch.resourcePatch
 import org.w3c.dom.Element
 
 private const val FROM_PACKAGE_NAME = "com.google.android.youtube.tv"
-private const val TO_PACKAGE_NAME = "app.morphe.android.youtube.tv"
+private const val TO_PACKAGE_NAME = "app.tvstream.android.youtube.tv"
 private const val APP_NAME = "YT TV+"
 private const val LAUNCHER = "android.intent.category.LAUNCHER"
 

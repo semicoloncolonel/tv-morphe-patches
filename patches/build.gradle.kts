@@ -1,4 +1,4 @@
-group = "app.morphe"
+group = "semicoloncolonel.tvstream"
 
 // patches-list.json for third-party tools, from Morphe's patches template.
 // gson is only on this task's classpath, never in the bundle.
@@ -18,12 +18,12 @@ tasks.register<JavaExec>("generatePatchesList") {
 
 patches {
     about {
-        name = "TV Morphe Patches"
+        name = "TV Stream Patches"
         description = "Ad-blocking and anti-tracking patches for Android TV streaming apps"
-        source = "https://github.com/semicoloncolonel/tv-morphe-patches"
+        source = "https://github.com/semicoloncolonel/tv-stream-patches"
         author = "semicoloncolonel"
         contact = "https://github.com/semicoloncolonel"
-        website = "https://github.com/semicoloncolonel/tv-morphe-patches"
+        website = "https://github.com/semicoloncolonel/tv-stream-patches"
         license = "GPLv3"
     }
 }

@@ -1,6 +1,6 @@
 # Known issues
 
-These problems are already known. Each row gives the cause, or a workaround when there is one. If your problem is not listed, please [report it](https://github.com/semicoloncolonel/tv-morphe-patches/issues/new/choose).
+These problems are already known. Each row gives the cause, or a workaround when there is one. If your problem is not listed, please [report it](https://github.com/semicoloncolonel/tv-stream-patches/issues/new/choose).
 
 Ad blockers and DNS filters, such as AdGuard, Control D, NextDNS, and Pi-hole, cause many playback and sign-in problems on their own. Before you report a problem, try again with them turned off.
 
@@ -13,3 +13,4 @@ Ad blockers and DNS filters, such as AdGuard, Control D, NextDNS, and Pi-hole, c
 | Hulu | The installer refuses the patched file with an error about the package kind, and the app does not install. | The patched result is a single APK saved with a bundle extension such as `.apkm` or `.apks`, and a split installer expects several APKs inside it. Rename the patched file to end in `.apk`, then install it as an ordinary app. See [Installing Hulu on Android TV](apps.md#installing-hulu-on-android-tv). |
 | NewsNation, Apple TV | On a TV, Morphe Manager may offer to update the app to the phone version (NewsNation 510.3.0, Apple TV 3.0.0). | The phone and Android TV apps share a package name, and Morphe Manager compares only version numbers. Ignore the update. The Android TV versions are NewsNation 4.94 and Apple TV 17.0.2. |
 | YouTube TV | YT TV+ closes as soon as it opens. | The patched file had no native libraries, which are in the `armeabi_v7a` part of the YouTube for Android TV bundle. Patch the variant marked APK on APKMirror, or the whole bundle. The patches now refuse a file without the native libraries. See [Installing YT TV+ on Android TV](apps.md#installing-yt-tv-on-android-tv). |
+| YouTube TV | A YT TV+ patched from TV Morphe Patches does not update to one patched from TV Stream Patches, and installs beside it. | YT TV+ now installs as `app.tvstream.android.youtube.tv` instead of `app.morphe.android.youtube.tv`. Uninstall the old copy and sign in again with the code at tv.youtube.com/start. |

@@ -41,11 +41,11 @@ DEV_LABEL = "dev pre-release"
 TESTING_LABEL = "testing on dev"
 APP_UPDATE_PREFIX = "App update: "
 INCOMPLETE_LABEL = "incomplete"
-# tv-morphe-patches runs this script from a checkout of this repository, with
+# tv-stream-patches runs this script from a checkout of this repository, with
 # its own forms, which have no "Phone or Android TV build" field.
 FORMS_DIR = os.environ.get("TRIAGE_FORMS_DIR", ".github/ISSUE_TEMPLATE")
 DEFAULT_BUILD = os.environ.get("TRIAGE_DEFAULT_BUILD", "")
-# The repository that takes Android TV reports ("owner/name"). mobile-morphe-patches
+# The repository that takes Android TV reports ("owner/name"). mobile-privacy-patches
 # sets it; this repository leaves it empty.
 TV_REPO = os.environ.get("TRIAGE_TV_REPO", "")
 # A heading that only one form has, which tells the forms apart.
@@ -230,7 +230,7 @@ def evaluate(fields, apps):
     # Descriptions tell a target's phone and TV builds apart only where the form
     # asks for the build. A form without that question (DEFAULT_BUILD, in the TV
     # source) has one build per app, and there a description such as "Beta" says
-    # nothing about the build (issue 63 in tv-morphe-patches).
+    # nothing about the build (issue 63 in tv-stream-patches).
     descriptions = entry["descriptions"] if reported_build else set()
     if descriptions and build.startswith("Android TV") and not any(is_tv(d) for d in descriptions):
         return {"kind": "build", "app": app, "version": match, "versions": versions,
