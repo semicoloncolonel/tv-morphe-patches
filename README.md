@@ -1,9 +1,11 @@
-<h1 align="center">TV Morphe Patches</h1>
+<h1 align="center">TV Stream Patches</h1>
 
 <p align="center">Ad-blocking and anti-tracking patches for Android TV streaming apps.</p>
 
+<p align="center">This project was called TV Morphe Patches until December 2026. Links to the old name lead here.</p>
+
 <p align="center">
-  <a href="https://morphe.software/add-source?github=semicoloncolonel/tv-morphe-patches"><img alt="Add to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_to-Morphe_Manager-4f46e5?style=for-the-badge"></a>
+  <a href="https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches"><img alt="Add to Morphe Manager" src="https://img.shields.io/badge/%2B_Add_to-Morphe_Manager-4f46e5?style=for-the-badge"></a>
   <br>
   <sub>Open this link on the device with Morphe Manager installed.</sub>
   <br><br>
@@ -24,8 +26,8 @@ This repository holds the source of the Android TV patches, their releases, the 
 
 ## Install
 
-1. Download the Android TV build of the app, in a version listed in [Supported apps](https://github.com/semicoloncolonel/tv-morphe-patches/blob/main/docs/apps.md), which also explains how to get the Android TV build.
-2. Add this source in Morphe Manager with the link above, or go to Sources, tap +, choose Remote, and paste `https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/main/patches-bundle.json`.
+1. Download the Android TV build of the app, in a version listed in [Supported apps](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/apps.md), which also explains how to get the Android TV build.
+2. Add this source in Morphe Manager with the link above, or go to Sources, tap +, choose Remote, and paste `https://raw.githubusercontent.com/semicoloncolonel/tv-stream-patches/main/patches-bundle.json`.
 3. Select the file and apply the patches.
 
 The phone patches are a separate source, [mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches). To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
@@ -34,7 +36,7 @@ The phone patches are a separate source, [mobile-morphe-patches](https://github.
 
 <!-- apps:start -->
 
-TV Morphe Patches supports 34 Android TV apps: ABC News, AMC+, Apple TV, CBS News, CNBC, CNN, Disney+, ESPN, Fandango at Home, Fox Local, Fox News, Fox One, HBO Max, Hulu, JustWatch, MGM+, MLB, Movies Anywhere, MS NOW, NBA, NBC News, NewsNation, NFL, PBS, Peacock, Plex, Pluto TV, Prime Video, Rakuten TV, Starz, The Roku Channel, Tubi, YouTube TV, and Zattoo. [Supported apps](https://github.com/semicoloncolonel/tv-morphe-patches/blob/main/docs/apps.md) lists the patches and the tested versions for each.
+TV Stream Patches supports 34 Android TV apps: ABC News, AMC+, Apple TV, CBS News, CNBC, CNN, Disney+, ESPN, Fandango at Home, Fox Local, Fox News, Fox One, HBO Max, Hulu, JustWatch, MGM+, MLB, Movies Anywhere, MS NOW, NBA, NBC News, NewsNation, NFL, PBS, Peacock, Plex, Pluto TV, Prime Video, Rakuten TV, Starz, The Roku Channel, Tubi, YouTube TV, and Zattoo. [Supported apps](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/apps.md) lists the patches and the tested versions for each.
 
 <!-- apps:end -->
 
@@ -46,7 +48,7 @@ No. This project does not take requests to bypass subscription paywalls. Virtual
 
 ## Report a problem
 
-Open an issue with one of the [forms in this repository](https://github.com/semicoloncolonel/tv-morphe-patches/issues/new/choose). For a security problem, follow the [security policy](SECURITY.md) instead.
+Open an issue with one of the [forms in this repository](https://github.com/semicoloncolonel/tv-stream-patches/issues/new/choose). For a security problem, follow the [security policy](SECURITY.md) instead.
 
 ## Contributing
 
@@ -58,7 +60,7 @@ These patches are free and will stay free. If they save you time and you would l
 
 ## Credits
 
-This project stands on other people's work. Many patches are ports of [ajstrick81's Android TV patches](https://github.com/ajstrick81/morphe-androidtv-patches), and the original hook designs are theirs, as is the Prime Video native ad strip. The Hulu native ad strip follows their native-adstrip-toolkit. The YouTube TV script injection comes from [FaroTV](https://github.com/KyVexo/farotv-patches), which builds on [ysamjo](https://github.com/ysamjo/morphe-patches) and [utv-runtime](https://github.com/DylanDuff/utv-runtime). [Morphe](https://github.com/MorpheApp/morphe-patches) and [ReVanced](https://github.com/ReVanced) built the patcher and the GmsCore support these patches use, and RookieEnough, hoo-dles, kondratjev, ShadowHook, and TinyXML-2 cover the rest.
+This project stands on other people's work. Many patches are ports of [ajstrick81's Android TV patches](https://github.com/ajstrick81/morphe-androidtv-patches), and the original hook designs are theirs, as is the Prime Video native ad strip. The Hulu native ad strip follows their native-adstrip-toolkit. The YouTube TV script injection comes from [FaroTV](https://github.com/KyVexo/farotv-patches), which builds on [ysamjo](https://github.com/ysamjo/morphe-patches) and [utv-runtime](https://github.com/DylanDuff/utv-runtime). [Morphe](https://github.com/MorpheApp/morphe-patches) and [ReVanced](https://github.com/ReVanced) built the patcher and the GmsCore support these patches use, and g9q, oSumAtrIX, hoo-dles, kondratjev, ShadowHook, and TinyXML-2 cover the rest.
 
 [NOTICE](NOTICE) lists every project these patches build on and what each one contributed.
 
