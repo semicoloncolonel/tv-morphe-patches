@@ -22,8 +22,6 @@
 
 This repository holds the source of the Android TV patches, their releases, the `patches-bundle.json` that Morphe Manager reads, and the issues for the Android TV apps.
 
-> **New source.** Starting version 1.2.0, the Android TV patches are built and released from this repository. The phone source, mobile-morphe-patches, includes the Android TV apps up to its 1.1.0 release. Hulu is in testing and is marked experimental.
-
 ## Install
 
 1. Download the Android TV build of the app, in a version listed in [Supported apps](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/apps.md), which also explains how to get the Android TV build.
@@ -52,7 +50,7 @@ Open an issue with one of the [forms in this repository](https://github.com/semi
 
 ## Contributing
 
-If you've patched an Android TV app this project covers, please send it here instead of starting a new source. See [CONTRIBUTING](CONTRIBUTING.md).
+If you have patched an Android TV app this project covers, please send it here instead of starting a new source. See [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Support
 
