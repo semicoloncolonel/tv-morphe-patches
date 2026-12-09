@@ -18,8 +18,8 @@ import android.util.Log;
  * catches everything).
  *
  * The native hook is a port of ajstrick81's Prime Video Android TV strip
- * (GPL-3.0, github.com/ajstrick81/morphe-androidtv-patches), built for arm64
- * (which they never shipped) and armeabi-v7a.
+ * (GPL-3.0, github.com/ajstrick81/morphe-androidtv-patches), built for arm64-v8a
+ * and armeabi-v7a.
  */
 @SuppressWarnings("unused")
 public final class PrimeVideoHookLoader {
