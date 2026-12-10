@@ -1,3 +1,10 @@
+# [1.3.0-dev.15](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.14...v1.3.0-dev.15) (2026-12-10)
+
+
+### Bug Fixes
+
+* testing Fandango at Home (Android TV) 10.21.a012, Fox Local (Android TV) 2.19.2 ([868a383](https://github.com/semicoloncolonel/tv-stream-patches/commit/868a383b9539bd4b7195b500d845bae8a7b9a060))
+
 # [1.3.0-dev.14](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.13...v1.3.0-dev.14) (2026-12-09)
 
 
