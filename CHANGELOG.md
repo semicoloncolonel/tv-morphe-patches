@@ -1,3 +1,10 @@
+# [1.3.0-dev.16](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.15...v1.3.0-dev.16) (2026-12-11)
+
+
+### Bug Fixes
+
+* testing ESPN (Android TV) 6.14.0 ([2834d7a](https://github.com/semicoloncolonel/tv-stream-patches/commit/2834d7a8e59ebaeccc1641db6813c766c1588463))
+
 # [1.3.0-dev.15](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.14...v1.3.0-dev.15) (2026-12-10)
 
 
