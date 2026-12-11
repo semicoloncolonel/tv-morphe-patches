@@ -4,6 +4,7 @@ import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.FormFactor
+import semicoloncolonel.mobilestream.patches.shared.misc.devTarget
 
 // ESPN ships two different apps under one package name: the phone app (8.x)
 // and the Android TV app (6.x). The TV app plays through Disney's streaming
@@ -15,7 +16,7 @@ object Constants {
         description = "The ESPN app.",
         apkFileType = ApkFileType.APKM,
         appIconColor = 0xCC0000,
-        targets = listOf(AppTarget("6.13.2")),
+        targets = listOf(AppTarget("6.13.2"), devTarget("6.14.0", versionCode = 1109834)),
         formFactor = FormFactor.TV,
     )
 }
