@@ -4,6 +4,7 @@ import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.FormFactor
+import semicoloncolonel.mobilestream.patches.shared.misc.devTarget
 
 object Constants {
     val COMPATIBILITY = Compatibility(
@@ -16,6 +17,7 @@ object Constants {
             AppTarget("10.44.5001", versionCode = 1067),
             AppTarget("10.46.5000", versionCode = 1069),
             AppTarget("10.48.5000", versionCode = 1073),
+            devTarget("10.49.5000", versionCode = 1077),
         ),
         formFactor = FormFactor.TV,
     )
