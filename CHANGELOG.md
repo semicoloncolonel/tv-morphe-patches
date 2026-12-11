@@ -1,3 +1,10 @@
+# [1.3.0-dev.17](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.16...v1.3.0-dev.17) (2026-12-11)
+
+
+### Bug Fixes
+
+* **Tubi:** Support Tubi 10.49.5000 in Remove social sign-in ([a9612ee](https://github.com/semicoloncolonel/tv-stream-patches/commit/a9612ee5ed923b8ca9968e2297ddc5caac125823))
+
 # [1.3.0-dev.16](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.15...v1.3.0-dev.16) (2026-12-11)
 
 
