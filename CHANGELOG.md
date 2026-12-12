@@ -1,3 +1,10 @@
+# [1.3.0-dev.19](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.18...v1.3.0-dev.19) (2026-12-12)
+
+
+### Bug Fixes
+
+* testing JustWatch (Android TV) 26.48.9, NBA (Android TV) 1.5.0.20261130160807 ([eef8d39](https://github.com/semicoloncolonel/tv-stream-patches/commit/eef8d3949ecf06e48b66a9b85290a4a5df56631c))
+
 # [1.3.0-dev.18](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.17...v1.3.0-dev.18) (2026-12-12)
 
 
