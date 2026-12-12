@@ -1,3 +1,10 @@
+# [1.3.0-dev.18](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.17...v1.3.0-dev.18) (2026-12-12)
+
+
+### Bug Fixes
+
+* **Plex:** Support Plex 2026.24.0 on the dev line ([f6eca58](https://github.com/semicoloncolonel/tv-stream-patches/commit/f6eca58138109c15c480238f5d71fc5015e85b3a)), closes [#74](https://github.com/semicoloncolonel/tv-stream-patches/issues/74)
+
 # [1.3.0-dev.17](https://github.com/semicoloncolonel/tv-stream-patches/compare/v1.3.0-dev.16...v1.3.0-dev.17) (2026-12-11)
 
 
