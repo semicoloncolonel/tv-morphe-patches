@@ -29,7 +29,7 @@ Credits:
   native-adstrip-toolkit: the in-process inflate/SSL_read interception
   methodology, the bundle/load native hook patch scaffolding, and the
   manifest-filter + reassembly design. The DASH period-stripping rules
-  follow HuluMpdFilter (the Hulu phone patch in mobile-morphe-patches),
+  follow HuluMpdFilter (the Hulu phone patch in mobile-enhancement-patches),
   itself after ajstrick81's PlutoDashManifestProbe.
   The Prime Video (Android TV) ad strip (libpvhook.so) is ajstrick81's
   primevideo-libignite-native hook: the libignite memcpy/memmove GOT import

@@ -20,7 +20,7 @@ private const val EXTENSION = "Lsemicoloncolonel/mobilestream/extension/amcplus/
 // Server-side ads are part of the stream, so each one is skipped as it starts
 // through the player's own skip, which seeks to the end of the ad whether or
 // not the ad allows skipping. See AmcPlusSkipAds in the extension. The phone
-// app's Skip ads (mobile-morphe-patches, AMC+ 3.10.0) works the same way.
+// app's Skip ads (mobile-enhancement-patches, AMC+ 3.10.0) works the same way.
 //
 // IMA client-side ads cannot be skipped through Doris, so their properties are
 // dropped from Vesper's AdConfig, and no IMA ad is requested.
