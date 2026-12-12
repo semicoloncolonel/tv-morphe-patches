@@ -27,7 +27,7 @@ When I start work on an idea, I turn it into an issue and link it here. The issu
 
 ## Out of scope
 
-- **Paywalls and premium features.** I do not take requests to bypass a paywall or unlock premium features. In almost every app, the server decides what you have paid for, so a patch on the phone cannot change it. A few apps make that decision on the phone itself. For those, I found and tested the patch myself and ship it off by default, and [What the patches do](https://github.com/semicoloncolonel/tv-stream-patches/blob/main/docs/patches.md) lists them.
+- **Paywalls and premium features.** I do not take requests to bypass a paywall or unlock premium features. In almost every app, the server decides what you have paid for, so a patch on the device cannot change it.
 - **Accepting terms for you.** A patch can decline tracking and consent prompts, but it will not accept a terms of service or license agreement on your behalf.
 - **Phone apps.** These go to the phone patch source.
 - **Bug reports.** A problem with a patch that already exists goes in an [issue](https://github.com/semicoloncolonel/tv-stream-patches/issues/new/choose).
